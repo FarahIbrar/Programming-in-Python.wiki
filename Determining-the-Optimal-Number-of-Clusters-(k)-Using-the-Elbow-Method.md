@@ -1,4 +1,15 @@
-# Determining the Optimal Number of Clusters (k) Using the Elbow Method
+## Overview
+
+This document provides a detailed explanation of how to determine the optimal number of clusters (𝑘) in clustering analysis using the elbow method. Clustering is a fundamental technique in data analysis, allowing for the partitioning of data into meaningful groups based on similarities.
+
+## Contents
+- Understanding 𝑘 in Clustering
+- Steps to Determine 𝑘
+- Elbow Point Interpretation
+- Interpreting the Elbow Plot
+- Decision on 𝑘
+- Implementation Considerations
+- Additional Considerations
 
 ## Understanding 𝑘 in Clustering:
 - In clustering analysis, determining the appropriate number of clusters 𝑘 is crucial for interpreting and understanding patterns in your data. 
