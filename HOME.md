@@ -85,7 +85,7 @@ The optimal 𝑘 is typically where the distortion starts to flatten out, indica
 - Consider the balance between model complexity (higher 𝑘) and the explanatory power of the clusters (lower distortion).
 
 ``` Python 
-Fo example:
+For example:
 If the elbow plot shows that distortion decreases sharply up to 𝑘 = 4,  
 and then the decrease becomes less pronounced, 𝑘 = 4 might be a suitable choice.
 ```
@@ -114,17 +114,17 @@ plt.show()
 ```
 After implementation, it looks something like this:
 
-<img src="https://github.com/FarahIbrar/Programming-in-Python/assets/168878908/45694b9d-e566-452e-bca0-96918023d4a9"width="600" height="400">
+<img src="https://github.com/FarahIbrar/Programming-in-Python/assets/168878908/45694b9d-e566-452e-bca0-96918023d4a9" width="600" height="400">
 
 Purple dots (Cluster 0): As there are many purple dots are clustered around the origin (0,0) and in the middle, it suggests that Cluster 0 represents customers who might have low to moderate 'Quantity' and 'TotalAmount'. These customers are neither the highest spenders nor the lowest, but somewhere in between. 
 
-More details on this can be found in the [Customer Segmentation for E-commerce](https://github.com/FarahIbrar/Programming-in-Python/blob/main/scikit-learn-projects/customer%20segmentation/Customer%20Segmentation%20for%20E-commerce.md) file.
+More details on this can be found in [Customer Segmentation for E-commerce file](https://github.com/FarahIbrar/Programming-in-Python/blob/main/scikit-learn-projects/customer%20segmentation/Customer%20Segmentation%20for%20E-commerce.md)
 
 6. Implementation Considerations:
 - Use Python libraries such as scikit-learn to perform K-means clustering and compute distortions for different 𝑘 values - can be found in [scikit-learn-projects](https://github.com/FarahIbrar/Programming-in-Python/tree/main/scikit-learn-projects/customer%20segmentation).
 - Ensure reproducibility by setting random seeds (e.g., random_state in scikit-learn).
 
-7.Additional Considerations:
+7. Additional Considerations:
 - If the elbow in the plot is not distinct, consider using other metrics like silhouette score to validate 𝑘.
 - Domain knowledge or business context can also provide insights into choosing 𝑘 based on what makes sense for interpreting the clusters.
 - Experimenting with different 𝑘 values and evaluating their impact on your data analysis can further refine your choice.
