@@ -1,3 +1,5 @@
+# How to Find the Optimal 𝑘 Using the Elbow Method?
+
 ## Overview
 
 This document provides a detailed explanation of how to determine the optimal number of clusters (𝑘) in clustering analysis using the elbow method. Clustering is a fundamental technique in data analysis, allowing for the partitioning of data into meaningful groups based on similarities.
