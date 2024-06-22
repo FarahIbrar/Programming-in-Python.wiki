@@ -10,6 +10,8 @@ This document provides a detailed explanation of how to determine the optimal nu
 - Elbow Point Interpretation
 - Interpreting the Elbow Plot
 - Decision on 𝑘
+- Choosing 𝑘
+- What does it look like after deciding 𝑘 = 4?
 - Implementation Considerations
 - Additional Considerations
 
@@ -88,11 +90,41 @@ If the elbow plot shows that distortion decreases sharply up to 𝑘 = 4,
 and then the decrease becomes less pronounced, 𝑘 = 4 might be a suitable choice.
 ```
 
-5. Implementation Considerations:
+5. So, what does it look like after deciding 𝑘 = 4?
+```python
+# Based on the elbow method, choose the optimal number of clusters (k)
+k = 4  # Adjust this based on your analysis from the elbow plot
+
+# Perform K-means clustering with the chosen k
+kmeans = KMeans(n_clusters=k, n_init=10, random_state=42)
+kmeans.fit(X_scaled)
+df['Cluster'] = kmeans.labels_
+
+# Visualize clusters
+plt.figure(figsize=(12, 8))
+sns.scatterplot(x='Quantity', y='TotalAmount', hue='Cluster', data=df, palette='viridis', s=100, alpha=0.8)
+plt.title('Customer Segmentation by K-means Clustering')
+plt.xlabel('Quantity')
+plt.ylabel('Total Amount')
+plt.legend(title='Cluster')
+
+# Save the scatter plot as PNG in your Jupyter repository
+plt.savefig('customer_segmentation.png')
+plt.show()
+```
+After implementation, it looks something like this:
+
+<img src="https://github.com/FarahIbrar/Programming-in-Python/assets/168878908/45694b9d-e566-452e-bca0-96918023d4a9"width="600" height="400">
+
+Purple dots (Cluster 0): As there are many purple dots are clustered around the origin (0,0) and in the middle, it suggests that Cluster 0 represents customers who might have low to moderate 'Quantity' and 'TotalAmount'. These customers are neither the highest spenders nor the lowest, but somewhere in between. 
+
+More details on this can be found in the [Customer Segmentation for E-commerce](https://github.com/FarahIbrar/Programming-in-Python/blob/main/scikit-learn-projects/customer%20segmentation/Customer%20Segmentation%20for%20E-commerce.md) file.
+
+6. Implementation Considerations:
 - Use Python libraries such as scikit-learn to perform K-means clustering and compute distortions for different 𝑘 values - can be found in [scikit-learn-projects](https://github.com/FarahIbrar/Programming-in-Python/tree/main/scikit-learn-projects/customer%20segmentation).
 - Ensure reproducibility by setting random seeds (e.g., random_state in scikit-learn).
 
-6.Additional Considerations:
+7.Additional Considerations:
 - If the elbow in the plot is not distinct, consider using other metrics like silhouette score to validate 𝑘.
 - Domain knowledge or business context can also provide insights into choosing 𝑘 based on what makes sense for interpreting the clusters.
 - Experimenting with different 𝑘 values and evaluating their impact on your data analysis can further refine your choice.
