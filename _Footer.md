@@ -11,6 +11,6 @@ For further reading and more advanced clustering techniques, consider the follow
 
 For questions, feedback, or further discussion, please contact: 
 - [Farah Ibrar](mailto:farah11ibrar@gmail.com)
-- [GitHub Repository](https://github.com/FarahIbrar)
+- [GitHub](https://github.com/FarahIbrar)
 
 Thank you for using this guide to determine the optimal number of clusters in your data analysis projects.
