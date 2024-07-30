@@ -1,5 +1,3 @@
-# FOOTER
-
 ## Additional Resources
 
 For further reading and more advanced clustering techniques, consider the following resources:
